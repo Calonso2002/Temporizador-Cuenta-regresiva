@@ -1,0 +1,8 @@
+# Programa 7: Cuenta regresiva
+import time
+
+segundos = int(input("¿Cuántos segundos quieres contar?: "))
+for i in range(segundos, 0, -1):
+    print(f"Tiempo restante: {i} segundos")
+    time.sleep(1)
+print("¡Tiempo cumplido! ⏰")
